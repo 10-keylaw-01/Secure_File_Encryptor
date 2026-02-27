@@ -1,0 +1,2 @@
+# No external Python packages needed!
+# Only uses standard library: tkinter, subprocess, os, sys
