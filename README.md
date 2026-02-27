@@ -329,7 +329,7 @@ Limitations: Liability, warranty
 
 **Report Issues:** GitHub Issues
 **Questions?** Open a Discussion thread
-**Security Vulnerabilities:** Email `security@yourdomain.com` (do not open public issues)
+**Security Vulnerabilities:** Email `lawrencekevinmwangi@gmail.com` (do not open public issues)
 
 ---
 
@@ -364,6 +364,6 @@ Planned features and improvements:
 
 ---
 
-**Made with ❤️ by the Secure File Encryptor Team**
+**Made with ❤️ by the Secure File Encryptor Team (BIT_Group_7.2026)**
 
 Last updated: February 2026
